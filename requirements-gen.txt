@@ -1,0 +1,4 @@
+-r requirements.txt
+diffusers>=0.30   # text to image
+accelerate
+safetensors

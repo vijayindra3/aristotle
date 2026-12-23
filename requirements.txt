@@ -1,0 +1,7 @@
+torch>=2.2
+torchvision>=0.17
+transformers>=4.45
+numpy
+pillow
+scipy          # the Hungarian matcher inside RT-DETR's loss
+gradio>=6.34   # only for the local web app

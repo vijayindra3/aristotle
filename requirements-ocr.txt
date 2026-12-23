@@ -1,0 +1,2 @@
+-r requirements.txt
+easyocr        # optional: reads text in pictures (downloads its own models on first use)

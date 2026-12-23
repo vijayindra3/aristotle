@@ -1,0 +1,17 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+runs/
+results/
+*.pt
+*.onnx
+*.safetensors
+VOCdevkit/
+.env
+.DS_Store
+*.tar
+.vscode/
+.idea/
+generated*.png
+found*.jpg
+out*.jpg
